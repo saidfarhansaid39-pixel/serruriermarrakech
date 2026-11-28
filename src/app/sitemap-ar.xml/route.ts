@@ -1,6 +1,6 @@
 import { getBaseSitemapUrls, getComboSitemapUrls, buildUrlsetXml, COMBO_CHUNK_SIZE } from "@/lib/sitemap-data"
 
-export const revalidate = 3600
+export const dynamic = "force-dynamic"
 
 export async function GET() {
   const [base, combos] = await Promise.all([getBaseSitemapUrls(), getComboSitemapUrls()])

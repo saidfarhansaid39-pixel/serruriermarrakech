@@ -1,6 +1,6 @@
 import { buildSitemapIndexXml } from "@/lib/sitemap-data"
 
-export const revalidate = 3600
+export const dynamic = "force-dynamic"
 
 export async function GET() {
   const xml = await buildSitemapIndexXml()
